@@ -1,0 +1,19 @@
+{
+  "name": "auth-detector-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for Authentication Component Detector",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["web-scraping", "api", "express"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
